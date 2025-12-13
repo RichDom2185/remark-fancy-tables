@@ -30,6 +30,8 @@
     "mdast-util-to-hast": "^13.2.1"
   },
   "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@types/hast": "^3.0.4",
     "@types/node": "^22.15.29",
     "ava": "^6.3.0",
     "dedent": "^1.6.0",
